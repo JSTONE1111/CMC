@@ -209,7 +209,7 @@ torchvision==0.18.0
 tornado==6.4
 tqdm==4.66.1
 traitlets==5.14.1
-transformers==4.26.1
+transformers==4.53.0
 triton==2.3.0
 ttach==0.0.3
 typer==0.9.4
